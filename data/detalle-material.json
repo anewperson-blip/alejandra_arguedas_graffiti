@@ -1,0 +1,201 @@
+{
+  "categorias": [
+    {
+      "nombre": "Materiales",
+      "subcategorias": [
+        {
+          "nombre": "Catálogo",
+          "eventos": [
+            {
+              "id": "posca",
+              "titulo": "Uni POSCA PC-5M",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 40,
+              "descripcion": "Marcador de pintura acrílica de alta cobertura, diseñado para trabajar sobre diferentes superficies como papel, madera, piedra y lienzo. Su formato permite controlar los trazos con facilidad, por lo que resulta útil para practicar lettering, realizar bocetos y experimentar con combinaciones de colores.",
+              "imagenes": [
+                "posca-1.jpg",
+                "posca-2.jpg",
+                "posca-3.jpg",
+                "posca-4.jpg",
+                "posca-5.jpg"
+              ],
+              "usos": [
+                "Dibujar y delinear letras.",
+                "Aplicar colores y pequeños degradados.",
+                "Trabajar detalles, contornos y efectos en ilustraciones."
+              ]
+            },
+            {
+              "id": "aerosoles",
+              "titulo": "Aerosoles",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 30,
+              "descripcion": "Pintura en spray para realizar trazos y rellenos.",
+              "imagenes": [
+                "mat-aerosoles.jpg"
+              ],
+              "usos": [
+                "Pintura en spray para realizar trazos y rellenos"
+              ]
+            },
+            {
+              "id": "marcadores",
+              "titulo": "Marcadores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 15,
+              "descripcion": "Ideales para practicar lettering, realizar bocetos y trabajar detalles.",
+              "imagenes": [
+                "mat-marcadores.jpg"
+              ],
+              "usos": [
+                "Ideales para practicar lettering, realizar bocetos y trabajar detalles,"
+              ]
+            },
+            {
+              "id": "boquillas",
+              "titulo": "Boquillas",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 25,
+              "descripcion": "Permiten controlar el ancho, la presión y el tipo de trazo.",
+              "imagenes": [
+                "mat-boquillas.jpg"
+              ],
+              "usos": [
+                "Permiten controlar el ancho, la presión y el tipo de trazo"
+              ]
+            },
+            {
+              "id": "sketchbook",
+              "titulo": "Sketchbook",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 15,
+              "descripcion": "Ejercicios y construcción de letras.",
+              "imagenes": [
+                "mat-sketchbook.jpg"
+              ],
+              "usos": [
+                "Ejercicios y construcción de letras."
+              ]
+            },
+            {
+              "id": "raspadores",
+              "titulo": "Raspadores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 20,
+              "descripcion": "Rellenar letras, realizar fondos, contornos.",
+              "imagenes": [
+                "mat-raspadores.jpg"
+              ],
+              "usos": [
+                "Rellenar letras, realizar fondos, contornos"
+              ]
+            },
+            {
+              "id": "tiralineas",
+              "titulo": "Tiralineas",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 10,
+              "descripcion": "Para dar un mejor acabado a tu proceso.",
+              "imagenes": [
+                "mat-tiralineas.jpg"
+              ],
+              "usos": [
+                "Para dar un mejor acabado a tu proceso"
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Productos similares",
+          "eventos": [
+            {
+              "id": "mtn",
+              "titulo": "MTN Acrylic Marker 2",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: completa la descripción y el precio en data/detalle-material.json.",
+              "imagenes": [
+                "sim-mtn.jpg"
+              ],
+              "usos": [
+                "Dibujar y delinear letras."
+              ]
+            },
+            {
+              "id": "paint",
+              "titulo": "Uni Paint Marker PX-30",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: completa la descripción y el precio en data/detalle-material.json.",
+              "imagenes": [
+                "sim-paint.jpg"
+              ],
+              "usos": [
+                "Dibujar y delinear letras."
+              ]
+            },
+            {
+              "id": "molotow",
+              "titulo": "Molotow ONE4ALL 227HS",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: completa la descripción y el precio en data/detalle-material.json.",
+              "imagenes": [
+                "sim-molotow.jpg"
+              ],
+              "usos": [
+                "Dibujar y delinear letras."
+              ]
+            },
+            {
+              "id": "acrylic",
+              "titulo": "Molotow ONE4ALL Acrylic Marker",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: completa la descripción y el precio en data/detalle-material.json.",
+              "imagenes": [
+                "sim-acrylic.jpg"
+              ],
+              "usos": [
+                "Dibujar y delinear letras."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

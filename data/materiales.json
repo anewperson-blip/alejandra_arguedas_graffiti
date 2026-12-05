@@ -1,0 +1,87 @@
+{
+  "pagina": {
+    "destacado": {
+      "imagen": "materiales-banner.jpg",
+      "titulo": "Lo más recomendado",
+      "texto": "Conoce los materiales del graffiti, descubre para qué sirve cada uno y encuentra alternativas para comenzar sin gastar demasiado."
+    }
+  },
+  "categorias": [
+    {
+      "nombre": "Materiales",
+      "subcategorias": [
+        {
+          "nombre": "Catálogo",
+          "eventos": [
+            {
+              "id": "aerosoles",
+              "titulo": "Aerosoles",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 30,
+              "descripcion": "Pintura en spray para realizar trazos y rellenos",
+              "imagen": "mat-aerosoles.jpg"
+            },
+            {
+              "id": "marcadores",
+              "titulo": "Marcadores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 15,
+              "descripcion": "Ideales para practicar lettering, realizar bocetos y trabajar detalles,",
+              "imagen": "mat-marcadores.jpg"
+            },
+            {
+              "id": "boquillas",
+              "titulo": "Boquillas",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 25,
+              "descripcion": "Permiten controlar el ancho, la presión y el tipo de trazo",
+              "imagen": "mat-boquillas.jpg"
+            },
+            {
+              "id": "sketchbook",
+              "titulo": "Sketchbook",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 15,
+              "descripcion": "Ejercicios y construcción de letras.",
+              "imagen": "mat-sketchbook.jpg"
+            },
+            {
+              "id": "raspadores",
+              "titulo": "Raspadores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 20,
+              "descripcion": "Rellenar letras, realizar fondos, contornos",
+              "imagen": "mat-raspadores.jpg"
+            },
+            {
+              "id": "tiralineas",
+              "titulo": "Tiralineas",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": 10,
+              "descripcion": "Para dar un mejor acabado a tu proceso",
+              "imagen": "mat-tiralineas.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

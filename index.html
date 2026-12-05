@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MURO | Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/inicio.css">
+  <script src="assets/js/inicio.js" defer></script>
+</head>
+<body data-raiz="">
+  <header class="cabecera">
+    <a class="logo" href="index.html"><img src="assets/img/logo.png" alt="MURO, ir al inicio"></a>
+    <button class="btn-guardados" type="button" aria-label="Ver guardados">
+      <svg viewBox="0 0 24 32" aria-hidden="true"><path d="M3 1h18a2 2 0 0 1 2 2v28l-11-5-11 5V3a2 2 0 0 1 2-2z"/></svg>
+    </button>
+    <nav class="menu" aria-label="Principal">
+      <a href="index.html" class="activo" aria-current="page">Inicio</a>
+      <a href="pages/artistas.html">Artistas</a>
+      <a href="pages/estilos.html">Estilos</a>
+      <a href="pages/ejercicios.html">Ejercicios</a>
+      <a href="pages/agenda.html">Agenda</a>
+      <a href="pages/materiales.html">Materiales</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="estado" role="status">Cargando…</p>
+    <section class="carrusel" aria-label="Destacados"><div class="pista"></div></section>
+    <div class="puntos"></div>
+    <h2 class="titulo">Próximos Eventos</h2>
+    <section class="eventos"></section>
+    <h2 class="titulo">Galería destacada</h2>
+    <section class="galeria"></section>
+  </main>
+
+  <dialog class="ventana">
+    <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+    <div class="ventana-cuerpo"></div>
+  </dialog>
+</body>
+</html>

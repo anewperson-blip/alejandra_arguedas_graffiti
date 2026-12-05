@@ -1,0 +1,91 @@
+/* ===== Base común: colores y tipografías del diseño en Figma ===== */
+:root {
+  --violeta-900: #2a1245;
+  --morado-600: #5b2a9e;
+  --blanco-100: #f1e4fa;
+  --gris: #ebebeb;
+  --barra: #dfdfdf;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f7f6fb url("../img/fondo-materiales.jpg") top center repeat;
+  color: var(--violeta-900);
+  font-family: "Golos Text", "Inter", "Segoe UI", sans-serif;
+}
+h1, h2, h3, p { margin: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--morado-600); outline-offset: 3px; }
+.cabecera, main { width: min(1440px, 100%); margin-inline: auto; padding-inline: clamp(12px, 2.1vw, 30px); }
+.cabecera { position: relative; padding-top: 18px; padding-bottom: 22px; min-height: 160px; }
+.logo { display: inline-block; }
+.logo img { width: 164px; }
+.volver { display: none; border: 0; background: none; font-size: 2.4rem; line-height: 1; padding: 0 8px; }
+.btn-guardados { position: absolute; top: 32px; right: 56px; border: 0; background: none; padding: 4px; }
+.btn-guardados svg { width: 30px; fill: #000; display: block; }
+.menu { display: flex; justify-content: space-between; align-items: center; width: min(908px, 100%); margin: -6px auto 0; padding: 8px 8px 8px 22px; background: var(--barra); border-radius: 22px; }
+.menu a { padding: 8px 13px; border-radius: 8px; font-weight: 800; font-size: 20px; line-height: 22px; }
+.menu a:hover { background: #cfc3dd; }
+.menu a.activo { background: var(--morado-600); color: var(--blanco-100); }
+main { padding-bottom: 60px; }
+.estado:empty { display: none; }
+.estado { text-align: center; font-weight: 700; padding: 20px; }
+.corazon { position: absolute; display: grid; place-items: center; width: 46px; aspect-ratio: 1; border: 0; border-radius: 50%; background: #fff; color: #555 !important; font-size: 25px; line-height: 1; box-shadow: 0 2px 6px #0003; z-index: 2; }
+.corazon.guardado { color: var(--morado-600) !important; background: var(--blanco-100); }
+.etiqueta { display: inline-block; border: 0; border-radius: 10px; padding: 8px 18px; background: var(--morado-600); color: var(--blanco-100); font-weight: 600; font-size: 18px; }
+button.etiqueta:hover, button.etiqueta[aria-pressed="true"] { background: var(--violeta-900); box-shadow: 0 0 0 3px #b99ce8; }
+.puntos { display: flex; justify-content: center; gap: 9px; padding: 14px; }
+.puntos button { width: 13px; height: 13px; padding: 0; border: 0; border-radius: 50%; background: #dcdcdc; }
+.puntos button[aria-current="true"] { background: #6a9fd8; }
+.ventana { width: min(520px, 92vw); max-height: 85vh; border: 0; border-radius: 22px; padding: 28px; color: var(--violeta-900); background: #faf4ff; }
+.ventana::backdrop { background: #1a0b2db3; }
+.ventana h2 { margin-bottom: 14px; padding-right: 30px; }
+.ventana img { border-radius: 14px; margin: 0 auto 14px; max-height: 45vh; }
+.ventana ul, .ventana ol { padding-left: 22px; line-height: 1.7; }
+.ventana .etiqueta { margin: 12px 8px 0 0; }
+.cerrar { position: absolute; top: 10px; right: 14px; border: 0; background: none; font-size: 2rem; }
+.guardado-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #d8c6ea; }
+.guardado-item a { font-weight: 700; text-decoration: underline; }
+
+/* ===== Esta ventana ===== */
+.destacado { background: #f3f0ec; border-radius: 26px; overflow: hidden; }
+.destacado img { width: 100%; }
+.destacado div { padding: 0 36px 40px; }
+.destacado h1 { font-size: clamp(30px, 4.4vw, 64px); font-weight: 900; }
+.destacado p { color: var(--morado-600); font-weight: 600; font-size: clamp(14px, 1.4vw, 20px); }
+.catalogo-titulo { font-size: 50px; font-weight: 800; margin: 60px 0 36px; }
+.catalogo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 27px; }
+.producto img { width: 100%; aspect-ratio: 442 / 373; object-fit: cover; border-radius: 28px; background: #fff; transition: transform .2s; }
+.producto:hover img { transform: translateY(-5px); }
+.producto div { display: flex; justify-content: space-between; gap: 12px; padding: 14px 10px 0; }
+.producto h3 { font-size: 24px; font-weight: 500; }
+.producto p { color: var(--morado-600); font-size: 15px; line-height: 1.6; max-width: 290px; }
+.producto strong { color: var(--morado-600); font-size: 32px; font-weight: 600; white-space: nowrap; padding-right: 20px; }
+
+/* ===== Celular ===== */
+@media (max-width: 760px) {
+  .cabecera { text-align: center; min-height: 0; padding-top: 10px; padding-bottom: 12px; }
+  .logo img { width: 100px; }
+  .volver { display: block; position: absolute; left: 6px; top: 10px; }
+  .btn-guardados { top: 16px; right: 14px; }
+  .btn-guardados svg { width: 20px; }
+  .menu { overflow-x: auto; justify-content: flex-start; gap: 4px; margin-top: 8px; padding: 5px; border-radius: 14px; }
+  .menu a { font-size: 14px; padding: 6px 10px; }
+  .corazon { width: 32px; font-size: 18px; }
+  .etiqueta { font-size: 13px; padding: 6px 12px; }
+  .destacado { border-radius: 16px; }
+  .destacado img { height: 200px; object-fit: cover; }
+  .destacado div { padding: 8px 14px 16px; }
+  .catalogo-titulo { font-size: 20px; margin: 20px 0 12px; }
+  .catalogo { grid-template-columns: 1fr; gap: 14px; }
+  .producto { display: grid; grid-template-columns: 1fr 110px; align-items: center; gap: 10px; }
+  .producto img { grid-column: 2; grid-row: 1; border-radius: 12px; aspect-ratio: 1; }
+  .producto div { grid-column: 1; grid-row: 1; flex-direction: column; padding: 0; gap: 4px; }
+  .producto h3 { font-size: 15px; }
+  .producto p { font-size: 12px; }
+  .producto strong { font-size: 15px; }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MURO | Agenda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/agenda.css">
+  <script src="../assets/js/agenda.js" defer></script>
+</head>
+<body data-raiz="../">
+  <header class="cabecera">
+    <button class="volver" type="button" aria-label="Volver">‹</button>
+    <a class="logo" href="../index.html"><img src="../assets/img/logo.png" alt="MURO, ir al inicio"></a>
+    <button class="btn-guardados" type="button" aria-label="Ver guardados">
+      <svg viewBox="0 0 24 32" aria-hidden="true"><path d="M3 1h18a2 2 0 0 1 2 2v28l-11-5-11 5V3a2 2 0 0 1 2-2z"/></svg>
+    </button>
+    <nav class="menu" aria-label="Principal">
+      <a href="../index.html">Inicio</a>
+      <a href="artistas.html">Artistas</a>
+      <a href="estilos.html">Estilos</a>
+      <a href="ejercicios.html">Ejercicios</a>
+      <a href="agenda.html" class="activo" aria-current="page">Agenda</a>
+      <a href="materiales.html">Materiales</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="estado" role="status">Cargando…</p>
+    <section class="calendario"><h1></h1><div class="semanas"></div></section>
+  </main>
+
+  <dialog class="ventana">
+    <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+    <div class="ventana-cuerpo"></div>
+  </dialog>
+</body>
+</html>

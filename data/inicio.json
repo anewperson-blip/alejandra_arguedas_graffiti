@@ -1,0 +1,201 @@
+{
+  "pagina": {
+    "lema": "Descubre estilos, aprende técnicas y encuentra tu propia forma de expresarte a través del graffiti."
+  },
+  "categorias": [
+    {
+      "nombre": "Destacados",
+      "subcategorias": [
+        {
+          "nombre": "Carrusel",
+          "eventos": [
+            {
+              "id": "destacado-1",
+              "titulo": "Graffiti Sunches en verde",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "hero-1.jpg",
+              "enlace": "estilos.html"
+            },
+            {
+              "id": "destacado-2",
+              "titulo": "Graffiti Kush en rosado",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "hero-2.jpg",
+              "enlace": "artistas.html"
+            },
+            {
+              "id": "destacado-3",
+              "titulo": "Graffiti amarillo con marcadores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "hero-3.jpg",
+              "enlace": "ejercicios.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Próximos eventos",
+      "subcategorias": [
+        {
+          "nombre": "Taller práctico",
+          "eventos": [
+            {
+              "id": "ev-stencil",
+              "titulo": "Taller de stencil",
+              "artista": "",
+              "fecha": "2026-08-08",
+              "hora": "",
+              "lugar": "La Paz",
+              "precioBs": null,
+              "descripcion": "Taller práctico"
+            }
+          ]
+        },
+        {
+          "nombre": "Galería de artistas locales",
+          "eventos": [
+            {
+              "id": "ev-lettering",
+              "titulo": "Concurso de lettering",
+              "artista": "",
+              "fecha": "2026-11-22",
+              "hora": "",
+              "lugar": "Santa Cruz",
+              "precioBs": null,
+              "descripcion": "Galería de artistas locales"
+            }
+          ]
+        },
+        {
+          "nombre": "Taller para principiantes",
+          "eventos": [
+            {
+              "id": "ev-materiales",
+              "titulo": "Charla sobre materiales",
+              "artista": "",
+              "fecha": "2026-12-12",
+              "hora": "",
+              "lugar": "La Paz",
+              "precioBs": null,
+              "descripcion": "Taller para principiantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Galería destacada",
+      "subcategorias": [
+        {
+          "nombre": "Piezas",
+          "eventos": [
+            {
+              "id": "destacada-1",
+              "titulo": "Pieza destacada 1",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "destacada-1.jpg"
+            },
+            {
+              "id": "destacada-2",
+              "titulo": "Pieza destacada 2",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "destacada-2.jpg"
+            },
+            {
+              "id": "destacada-3",
+              "titulo": "Pieza destacada 3",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "destacada-3.jpg"
+            },
+            {
+              "id": "destacada-4",
+              "titulo": "Pieza destacada 4",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "destacada-4.jpg"
+            },
+            {
+              "id": "destacada-5",
+              "titulo": "Pieza destacada 5",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "destacada-5.jpg"
+            },
+            {
+              "id": "destacada-6",
+              "titulo": "Pieza destacada 6",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "destacada-6.jpg"
+            },
+            {
+              "id": "destacada-7",
+              "titulo": "Pieza destacada 7",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "destacada-7.jpg"
+            },
+            {
+              "id": "destacada-8",
+              "titulo": "Pieza destacada 8",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "destacada-8.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

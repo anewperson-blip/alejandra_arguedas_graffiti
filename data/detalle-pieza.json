@@ -1,0 +1,249 @@
+{
+  "pagina": {
+    "autor": {
+      "nombre": "Deko",
+      "avatar": "avatar-deko.jpg"
+    }
+  },
+  "categorias": [
+    {
+      "nombre": "Piezas",
+      "subcategorias": [
+        {
+          "nombre": "Bubble Letters",
+          "eventos": [
+            {
+              "id": "entre-formas",
+              "titulo": "Entre formas y colores",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Una composición de letras redondeadas que combina colores vibrantes, contornos definidos y formas superpuestas. La pieza explora el uso del volumen y el contraste para conseguir una composición llamativa y dinámica.",
+              "imagenes": [
+                "pieza-1.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Bubble Letters",
+                "Color blocking"
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Lettering",
+          "eventos": [
+            {
+              "id": "destacada-1",
+              "titulo": "Pieza destacada 1",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: escribe aquí la descripción de esta pieza en data/detalle-pieza.json.",
+              "imagenes": [
+                "destacada-1.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Lettering"
+              ]
+            },
+            {
+              "id": "destacada-2",
+              "titulo": "Pieza destacada 2",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: escribe aquí la descripción de esta pieza en data/detalle-pieza.json.",
+              "imagenes": [
+                "destacada-2.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Lettering"
+              ]
+            },
+            {
+              "id": "destacada-3",
+              "titulo": "Pieza destacada 3",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: escribe aquí la descripción de esta pieza en data/detalle-pieza.json.",
+              "imagenes": [
+                "destacada-3.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Lettering"
+              ]
+            },
+            {
+              "id": "destacada-4",
+              "titulo": "Pieza destacada 4",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: escribe aquí la descripción de esta pieza en data/detalle-pieza.json.",
+              "imagenes": [
+                "destacada-4.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Lettering"
+              ]
+            },
+            {
+              "id": "destacada-5",
+              "titulo": "Pieza destacada 5",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: escribe aquí la descripción de esta pieza en data/detalle-pieza.json.",
+              "imagenes": [
+                "destacada-5.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Lettering"
+              ]
+            },
+            {
+              "id": "destacada-6",
+              "titulo": "Pieza destacada 6",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: escribe aquí la descripción de esta pieza en data/detalle-pieza.json.",
+              "imagenes": [
+                "destacada-6.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Lettering"
+              ]
+            },
+            {
+              "id": "destacada-7",
+              "titulo": "Pieza destacada 7",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: escribe aquí la descripción de esta pieza en data/detalle-pieza.json.",
+              "imagenes": [
+                "destacada-7.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Lettering"
+              ]
+            },
+            {
+              "id": "destacada-8",
+              "titulo": "Pieza destacada 8",
+              "artista": "Deko",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Texto de ejemplo: escribe aquí la descripción de esta pieza en data/detalle-pieza.json.",
+              "imagenes": [
+                "destacada-8.jpg",
+                "pieza-2.jpg",
+                "pieza-3.jpg",
+                "pieza-4.jpg",
+                "pieza-5.jpg"
+              ],
+              "etiquetas": [
+                "Lettering"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Comentarios",
+      "subcategorias": [
+        {
+          "nombre": "Recientes",
+          "eventos": [
+            {
+              "id": "comentario-1",
+              "titulo": "Comentario de Luna",
+              "artista": "Luna",
+              "fecha": "2026-11-08",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Me encanta cómo combinaste los colores, especialmente el contraste entre el fondo y las letras.",
+              "avatar": "avatar-luna.jpg"
+            },
+            {
+              "id": "comentario-2",
+              "titulo": "Comentario de Andrés",
+              "artista": "Andrés",
+              "fecha": "2026-11-09",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "¡Muy buen volumen! ¿Qué tipo de marcadores utilizaste? Me gustaría saber más de ellos",
+              "avatar": "avatar-andres.jpg"
+            },
+            {
+              "id": "comentario-3",
+              "titulo": "Comentario de Mika",
+              "artista": "Mika",
+              "fecha": "2026-11-10",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Increíble trabajo!! Me gustaría aprender a hacer este tipo de letras, podrías subir un tutorial?",
+              "avatar": "avatar-mika.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

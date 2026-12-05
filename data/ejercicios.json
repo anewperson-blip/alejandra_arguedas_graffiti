@@ -1,0 +1,617 @@
+{
+  "pagina": {
+    "pasos": [
+      "Observa el ejemplo.",
+      "Cópialo despacio en una hoja con lápiz.",
+      "Repásalo con marcador y repite cinco veces."
+    ]
+  },
+  "categorias": [
+    {
+      "nombre": "Banner",
+      "subcategorias": [
+        {
+          "nombre": "Principal",
+          "eventos": [
+            {
+              "id": "banner-1",
+              "titulo": "Letras de práctica",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "ejercicios-banner.jpg"
+            },
+            {
+              "id": "banner-2",
+              "titulo": "Letras de práctica",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "hero-1.jpg"
+            },
+            {
+              "id": "banner-3",
+              "titulo": "Letras de práctica",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "hero-3.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Ejercicios",
+      "subcategorias": [
+        {
+          "nombre": "Trazos y control",
+          "eventos": [
+            {
+              "id": "ej-1-0",
+              "titulo": "Primeros trazos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "De la línea al zigzag: afina el pulso.",
+              "imagen": "ejercicio-1-1.jpg"
+            },
+            {
+              "id": "ej-1-1",
+              "titulo": "Construye tu alfabeto",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "De la línea al zigzag: afina el pulso.",
+              "imagen": "ejercicio-1-2.jpg"
+            },
+            {
+              "id": "ej-1-2",
+              "titulo": "Dale forma a tus letras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "De la línea al zigzag: afina el pulso.",
+              "imagen": "ejercicio-1-3.jpg"
+            },
+            {
+              "id": "ej-1-3",
+              "titulo": "Crea tus primeras palabras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "De la línea al zigzag: afina el pulso.",
+              "imagen": "ejercicio-1-4.jpg"
+            },
+            {
+              "id": "ej-1-4",
+              "titulo": "Primeros trazos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "De la línea al zigzag: afina el pulso.",
+              "imagen": "ejercicio-1-1.jpg"
+            },
+            {
+              "id": "ej-1-5",
+              "titulo": "Construye tu alfabeto",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "De la línea al zigzag: afina el pulso.",
+              "imagen": "ejercicio-1-2.jpg"
+            },
+            {
+              "id": "ej-1-6",
+              "titulo": "Dale forma a tus letras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "De la línea al zigzag: afina el pulso.",
+              "imagen": "ejercicio-1-3.jpg"
+            },
+            {
+              "id": "ej-1-7",
+              "titulo": "Crea tus primeras palabras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "De la línea al zigzag: afina el pulso.",
+              "imagen": "ejercicio-1-4.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "Cajas y cuadrículas",
+          "eventos": [
+            {
+              "id": "ej-2-0",
+              "titulo": "Conoce los colores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Usa la cuadrícula para dar forma y volumen.",
+              "imagen": "ejercicio-2-1.jpg"
+            },
+            {
+              "id": "ej-2-1",
+              "titulo": "Degradado básico",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Usa la cuadrícula para dar forma y volumen.",
+              "imagen": "ejercicio-2-2.jpg"
+            },
+            {
+              "id": "ej-2-2",
+              "titulo": "Sombras y volumen",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Usa la cuadrícula para dar forma y volumen.",
+              "imagen": "ejercicio-2-3.jpg"
+            },
+            {
+              "id": "ej-2-3",
+              "titulo": "Luces y efectos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Usa la cuadrícula para dar forma y volumen.",
+              "imagen": "ejercicio-2-4.jpg"
+            },
+            {
+              "id": "ej-2-4",
+              "titulo": "Conoce los colores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Usa la cuadrícula para dar forma y volumen.",
+              "imagen": "ejercicio-2-1.jpg"
+            },
+            {
+              "id": "ej-2-5",
+              "titulo": "Degradado básico",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Usa la cuadrícula para dar forma y volumen.",
+              "imagen": "ejercicio-2-2.jpg"
+            },
+            {
+              "id": "ej-2-6",
+              "titulo": "Sombras y volumen",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Usa la cuadrícula para dar forma y volumen.",
+              "imagen": "ejercicio-2-3.jpg"
+            },
+            {
+              "id": "ej-2-7",
+              "titulo": "Luces y efectos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Usa la cuadrícula para dar forma y volumen.",
+              "imagen": "ejercicio-2-4.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "Doble línea (outline)",
+          "eventos": [
+            {
+              "id": "ej-3-0",
+              "titulo": "Primeros trazos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Dibuja un segundo contorno a tus letras.",
+              "imagen": "ejercicio-3-1.jpg"
+            },
+            {
+              "id": "ej-3-1",
+              "titulo": "Construye tu alfabeto",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Dibuja un segundo contorno a tus letras.",
+              "imagen": "ejercicio-3-2.jpg"
+            },
+            {
+              "id": "ej-3-2",
+              "titulo": "Dale forma a tus letras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Dibuja un segundo contorno a tus letras.",
+              "imagen": "ejercicio-3-3.jpg"
+            },
+            {
+              "id": "ej-3-3",
+              "titulo": "Crea tus primeras palabras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Dibuja un segundo contorno a tus letras.",
+              "imagen": "ejercicio-3-4.jpg"
+            },
+            {
+              "id": "ej-3-4",
+              "titulo": "Primeros trazos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Dibuja un segundo contorno a tus letras.",
+              "imagen": "ejercicio-3-1.jpg"
+            },
+            {
+              "id": "ej-3-5",
+              "titulo": "Construye tu alfabeto",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Dibuja un segundo contorno a tus letras.",
+              "imagen": "ejercicio-3-2.jpg"
+            },
+            {
+              "id": "ej-3-6",
+              "titulo": "Dale forma a tus letras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Dibuja un segundo contorno a tus letras.",
+              "imagen": "ejercicio-3-3.jpg"
+            },
+            {
+              "id": "ej-3-7",
+              "titulo": "Crea tus primeras palabras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Dibuja un segundo contorno a tus letras.",
+              "imagen": "ejercicio-3-4.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "Ondas, puentes y arcos",
+          "eventos": [
+            {
+              "id": "ej-4-0",
+              "titulo": "Conoce los colores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Repite ondas y arcos sin perder el ritmo.",
+              "imagen": "ejercicio-4-1.jpg"
+            },
+            {
+              "id": "ej-4-1",
+              "titulo": "Degradado básico",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Repite ondas y arcos sin perder el ritmo.",
+              "imagen": "ejercicio-4-2.jpg"
+            },
+            {
+              "id": "ej-4-2",
+              "titulo": "Sombras y volumen",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Repite ondas y arcos sin perder el ritmo.",
+              "imagen": "ejercicio-4-3.jpg"
+            },
+            {
+              "id": "ej-4-3",
+              "titulo": "Luces y efectos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Repite ondas y arcos sin perder el ritmo.",
+              "imagen": "ejercicio-4-4.jpg"
+            },
+            {
+              "id": "ej-4-4",
+              "titulo": "Conoce los colores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Repite ondas y arcos sin perder el ritmo.",
+              "imagen": "ejercicio-4-1.jpg"
+            },
+            {
+              "id": "ej-4-5",
+              "titulo": "Degradado básico",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Repite ondas y arcos sin perder el ritmo.",
+              "imagen": "ejercicio-4-2.jpg"
+            },
+            {
+              "id": "ej-4-6",
+              "titulo": "Sombras y volumen",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Repite ondas y arcos sin perder el ritmo.",
+              "imagen": "ejercicio-4-3.jpg"
+            },
+            {
+              "id": "ej-4-7",
+              "titulo": "Luces y efectos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Repite ondas y arcos sin perder el ritmo.",
+              "imagen": "ejercicio-4-4.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "Extensiones y giros",
+          "eventos": [
+            {
+              "id": "ej-5-0",
+              "titulo": "Primeros trazos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Alarga los trazos y remata con un giro.",
+              "imagen": "ejercicio-5-1.jpg"
+            },
+            {
+              "id": "ej-5-1",
+              "titulo": "Construye tu alfabeto",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Alarga los trazos y remata con un giro.",
+              "imagen": "ejercicio-5-2.jpg"
+            },
+            {
+              "id": "ej-5-2",
+              "titulo": "Dale forma a tus letras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Alarga los trazos y remata con un giro.",
+              "imagen": "ejercicio-5-3.jpg"
+            },
+            {
+              "id": "ej-5-3",
+              "titulo": "Crea tus primeras palabras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Alarga los trazos y remata con un giro.",
+              "imagen": "ejercicio-5-4.jpg"
+            },
+            {
+              "id": "ej-5-4",
+              "titulo": "Primeros trazos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Alarga los trazos y remata con un giro.",
+              "imagen": "ejercicio-5-1.jpg"
+            },
+            {
+              "id": "ej-5-5",
+              "titulo": "Construye tu alfabeto",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Alarga los trazos y remata con un giro.",
+              "imagen": "ejercicio-5-2.jpg"
+            },
+            {
+              "id": "ej-5-6",
+              "titulo": "Dale forma a tus letras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Alarga los trazos y remata con un giro.",
+              "imagen": "ejercicio-5-3.jpg"
+            },
+            {
+              "id": "ej-5-7",
+              "titulo": "Crea tus primeras palabras",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Alarga los trazos y remata con un giro.",
+              "imagen": "ejercicio-5-4.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "Sombras, 3D y dirección de luz",
+          "eventos": [
+            {
+              "id": "ej-6-0",
+              "titulo": "Conoce los colores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Elige de dónde viene la luz y añade sombra.",
+              "imagen": "ejercicio-6-1.jpg"
+            },
+            {
+              "id": "ej-6-1",
+              "titulo": "Degradado básico",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Elige de dónde viene la luz y añade sombra.",
+              "imagen": "ejercicio-6-2.jpg"
+            },
+            {
+              "id": "ej-6-2",
+              "titulo": "Sombras y volumen",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Elige de dónde viene la luz y añade sombra.",
+              "imagen": "ejercicio-6-3.jpg"
+            },
+            {
+              "id": "ej-6-3",
+              "titulo": "Luces y efectos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Elige de dónde viene la luz y añade sombra.",
+              "imagen": "ejercicio-6-4.jpg"
+            },
+            {
+              "id": "ej-6-4",
+              "titulo": "Conoce los colores",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Elige de dónde viene la luz y añade sombra.",
+              "imagen": "ejercicio-6-1.jpg"
+            },
+            {
+              "id": "ej-6-5",
+              "titulo": "Degradado básico",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Elige de dónde viene la luz y añade sombra.",
+              "imagen": "ejercicio-6-2.jpg"
+            },
+            {
+              "id": "ej-6-6",
+              "titulo": "Sombras y volumen",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Elige de dónde viene la luz y añade sombra.",
+              "imagen": "ejercicio-6-3.jpg"
+            },
+            {
+              "id": "ej-6-7",
+              "titulo": "Luces y efectos",
+              "artista": "",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "Elige de dónde viene la luz y añade sombra.",
+              "imagen": "ejercicio-6-4.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "categorias": [
+    {
+      "nombre": "Noviembre",
+      "subcategorias": [
+        {
+          "nombre": "Semana 1",
+          "eventos": [
+            {
+              "id": "agenda-1",
+              "titulo": "Introducción al lettering",
+              "artista": "",
+              "fecha": "2026-11-12",
+              "hora": "14:00",
+              "lugar": "La Paz",
+              "precioBs": null,
+              "descripcion": "Evento 1",
+              "horaFin": "15:00",
+              "columna": 1
+            },
+            {
+              "id": "agenda-2",
+              "titulo": "Taller de stencil",
+              "artista": "",
+              "fecha": "2026-11-25",
+              "hora": "14:00",
+              "lugar": "Santa Cruz",
+              "precioBs": null,
+              "descripcion": "Evento 2",
+              "horaFin": "15:00",
+              "columna": 2
+            },
+            {
+              "id": "agenda-3",
+              "titulo": "Charla sobre materiales",
+              "artista": "",
+              "fecha": "2026-11-30",
+              "hora": "14:00",
+              "lugar": "La Paz",
+              "precioBs": null,
+              "descripcion": "Evento 3",
+              "horaFin": "15:00",
+              "columna": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Semana 2",
+          "eventos": [
+            {
+              "id": "agenda-4",
+              "titulo": "Encuentro de artistas urbanos",
+              "artista": "",
+              "fecha": "2026-11-02",
+              "hora": "14:00",
+              "lugar": "Cochabamba",
+              "precioBs": null,
+              "descripcion": "Evento 4",
+              "horaFin": "15:00",
+              "columna": 3
+            },
+            {
+              "id": "agenda-5",
+              "titulo": "Concurso de formas",
+              "artista": "",
+              "fecha": "2026-11-09",
+              "hora": "14:00",
+              "lugar": "La Paz",
+              "precioBs": null,
+              "descripcion": "Evento 5",
+              "horaFin": "15:00",
+              "columna": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Semana 3",
+          "eventos": [
+            {
+              "id": "agenda-6",
+              "titulo": "Crea tu primer stencil",
+              "artista": "",
+              "fecha": "2026-11-15",
+              "hora": "14:00",
+              "lugar": "La Paz",
+              "precioBs": null,
+              "descripcion": "Evento 6",
+              "horaFin": "15:00",
+              "columna": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

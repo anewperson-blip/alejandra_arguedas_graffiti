@@ -1,0 +1,234 @@
+{
+  "pagina": {
+    "artista": {
+      "nombre": "Etsy",
+      "avatar": "avatar-etsy.jpg"
+    },
+    "filtros": [
+      "Stencil",
+      "Block letters",
+      "Throw-up"
+    ]
+  },
+  "categorias": [
+    {
+      "nombre": "Banner",
+      "subcategorias": [
+        {
+          "nombre": "Principal",
+          "eventos": [
+            {
+              "id": "banner-1",
+              "titulo": "Graffiti Pisa",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "artista-banner.jpg"
+            },
+            {
+              "id": "banner-2",
+              "titulo": "Graffiti Sunches",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "hero-1.jpg"
+            },
+            {
+              "id": "banner-3",
+              "titulo": "Graffiti Kush",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "hero-2.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Obras",
+      "subcategorias": [
+        {
+          "nombre": "Stencil",
+          "eventos": [
+            {
+              "id": "obra-1",
+              "titulo": "Alfabeto Graffiti",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-1.jpg",
+              "ancha": false,
+              "orden": 1
+            },
+            {
+              "id": "obra-4",
+              "titulo": "Deardof",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-4.jpg",
+              "ancha": true,
+              "orden": 4
+            },
+            {
+              "id": "obra-7",
+              "titulo": "Alfabeto Graffiti",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-7.jpg",
+              "ancha": false,
+              "orden": 7
+            },
+            {
+              "id": "obra-10",
+              "titulo": "Deardof",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-10.jpg",
+              "ancha": true,
+              "orden": 10
+            }
+          ]
+        },
+        {
+          "nombre": "Block letters",
+          "eventos": [
+            {
+              "id": "obra-2",
+              "titulo": "Tags alternativos",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-2.jpg",
+              "ancha": false,
+              "orden": 2
+            },
+            {
+              "id": "obra-5",
+              "titulo": "Concurso de formas",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-5.jpg",
+              "ancha": false,
+              "orden": 5
+            },
+            {
+              "id": "obra-8",
+              "titulo": "Tags alternativos",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-8.jpg",
+              "ancha": false,
+              "orden": 8
+            },
+            {
+              "id": "obra-11",
+              "titulo": "Concurso de formas",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-11.jpg",
+              "ancha": false,
+              "orden": 11
+            }
+          ]
+        },
+        {
+          "nombre": "Throw-up",
+          "eventos": [
+            {
+              "id": "obra-3",
+              "titulo": "Anger is a poison",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-3.jpg",
+              "ancha": true,
+              "orden": 3
+            },
+            {
+              "id": "obra-6",
+              "titulo": "B&N practica",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-6.jpg",
+              "ancha": false,
+              "orden": 6
+            },
+            {
+              "id": "obra-9",
+              "titulo": "Anger is a poison",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-9.jpg",
+              "ancha": true,
+              "orden": 9
+            },
+            {
+              "id": "obra-12",
+              "titulo": "B&N practica",
+              "artista": "Etsy",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "obra-12.jpg",
+              "ancha": false,
+              "orden": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

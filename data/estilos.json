@@ -1,0 +1,415 @@
+{
+  "pagina": {
+    "filtros": [
+      "Stencil",
+      "Bubble Letters",
+      "Block Letters",
+      "Wildstyle",
+      "Throw-up"
+    ]
+  },
+  "categorias": [
+    {
+      "nombre": "Estilos",
+      "subcategorias": [
+        {
+          "nombre": "Stencil",
+          "eventos": [
+            {
+              "id": "estilo-1",
+              "titulo": "Pieza en estilo Stencil",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-1.jpg",
+              "orden": 1
+            },
+            {
+              "id": "estilo-6",
+              "titulo": "Pieza en estilo Stencil",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-6.jpg",
+              "orden": 6
+            },
+            {
+              "id": "estilo-11",
+              "titulo": "Pieza en estilo Stencil",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-11.jpg",
+              "orden": 11
+            },
+            {
+              "id": "estilo-16",
+              "titulo": "Pieza en estilo Stencil",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-16.jpg",
+              "orden": 16
+            },
+            {
+              "id": "estilo-21",
+              "titulo": "Pieza en estilo Stencil",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-21.jpg",
+              "orden": 21
+            },
+            {
+              "id": "estilo-26",
+              "titulo": "Pieza en estilo Stencil",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-26.jpg",
+              "orden": 26
+            },
+            {
+              "id": "estilo-31",
+              "titulo": "Pieza en estilo Stencil",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-31.jpg",
+              "orden": 31
+            }
+          ]
+        },
+        {
+          "nombre": "Bubble Letters",
+          "eventos": [
+            {
+              "id": "estilo-2",
+              "titulo": "Pieza en estilo Bubble Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-2.jpg",
+              "orden": 2
+            },
+            {
+              "id": "estilo-7",
+              "titulo": "Pieza en estilo Bubble Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-7.jpg",
+              "orden": 7
+            },
+            {
+              "id": "estilo-12",
+              "titulo": "Pieza en estilo Bubble Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-12.jpg",
+              "orden": 12
+            },
+            {
+              "id": "estilo-17",
+              "titulo": "Pieza en estilo Bubble Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-17.jpg",
+              "orden": 17
+            },
+            {
+              "id": "estilo-22",
+              "titulo": "Pieza en estilo Bubble Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-22.jpg",
+              "orden": 22
+            },
+            {
+              "id": "estilo-27",
+              "titulo": "Pieza en estilo Bubble Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-27.jpg",
+              "orden": 27
+            }
+          ]
+        },
+        {
+          "nombre": "Block Letters",
+          "eventos": [
+            {
+              "id": "estilo-3",
+              "titulo": "Pieza en estilo Block Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-3.jpg",
+              "orden": 3
+            },
+            {
+              "id": "estilo-8",
+              "titulo": "Pieza en estilo Block Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-8.jpg",
+              "orden": 8
+            },
+            {
+              "id": "estilo-13",
+              "titulo": "Pieza en estilo Block Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-13.jpg",
+              "orden": 13
+            },
+            {
+              "id": "estilo-18",
+              "titulo": "Pieza en estilo Block Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-18.jpg",
+              "orden": 18
+            },
+            {
+              "id": "estilo-23",
+              "titulo": "Pieza en estilo Block Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-23.jpg",
+              "orden": 23
+            },
+            {
+              "id": "estilo-28",
+              "titulo": "Pieza en estilo Block Letters",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-28.jpg",
+              "orden": 28
+            }
+          ]
+        },
+        {
+          "nombre": "Wildstyle",
+          "eventos": [
+            {
+              "id": "estilo-4",
+              "titulo": "Pieza en estilo Wildstyle",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-4.jpg",
+              "orden": 4
+            },
+            {
+              "id": "estilo-9",
+              "titulo": "Pieza en estilo Wildstyle",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-9.jpg",
+              "orden": 9
+            },
+            {
+              "id": "estilo-14",
+              "titulo": "Pieza en estilo Wildstyle",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-14.jpg",
+              "orden": 14
+            },
+            {
+              "id": "estilo-19",
+              "titulo": "Pieza en estilo Wildstyle",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-19.jpg",
+              "orden": 19
+            },
+            {
+              "id": "estilo-24",
+              "titulo": "Pieza en estilo Wildstyle",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-24.jpg",
+              "orden": 24
+            },
+            {
+              "id": "estilo-29",
+              "titulo": "Pieza en estilo Wildstyle",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-29.jpg",
+              "orden": 29
+            }
+          ]
+        },
+        {
+          "nombre": "Throw-up",
+          "eventos": [
+            {
+              "id": "estilo-5",
+              "titulo": "Pieza en estilo Throw-up",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-5.jpg",
+              "orden": 5
+            },
+            {
+              "id": "estilo-10",
+              "titulo": "Pieza en estilo Throw-up",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-10.jpg",
+              "orden": 10
+            },
+            {
+              "id": "estilo-15",
+              "titulo": "Pieza en estilo Throw-up",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-15.jpg",
+              "orden": 15
+            },
+            {
+              "id": "estilo-20",
+              "titulo": "Pieza en estilo Throw-up",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-20.jpg",
+              "orden": 20
+            },
+            {
+              "id": "estilo-25",
+              "titulo": "Pieza en estilo Throw-up",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-25.jpg",
+              "orden": 25
+            },
+            {
+              "id": "estilo-30",
+              "titulo": "Pieza en estilo Throw-up",
+              "artista": "capri",
+              "fecha": "",
+              "hora": "",
+              "lugar": "",
+              "precioBs": null,
+              "descripcion": "",
+              "imagen": "estilo-30.jpg",
+              "orden": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
