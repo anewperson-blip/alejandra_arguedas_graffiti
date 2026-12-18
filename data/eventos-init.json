@@ -1,24 +1,19 @@
 {
-  "categorias": [
-    {
-      "nombre": "",
-      "subcategorias": [
-        {
-          "nombre": "",
-          "eventos": [
-            {
-              "id": "",
-              "titulo": "",
-              "artista": "",
-              "fecha": "",
-              "hora": "",
-              "lugar": "",
-              "precioBs": null,
-              "descripcion": ""
-            }
-          ]
-        }
-      ]
-    }
-  ]
-}
+ "proximos":[
+  {"mes":"AGO","dia":"08","titulo":"Taller de stencil","sub":"Taller práctico","lugar":"La Paz"},
+  {"mes":"NOV","dia":"22","titulo":"Concurso de lettering","sub":"Galería de artistas locales","lugar":"Santa Cruz"},
+  {"mes":"DIC","dia":"12","titulo":"Charla sobre materiales","sub":"Taller para principiantes","lugar":"La Paz"}],
+ "eventos":[
+  {"id":1,"n":"Evento 1","titulo":"Introducción al lettering","lugar":"La Paz","dia":"12","mes":"Nov","anio":2026,"hora":"2-3PM","fila":1},
+  {"id":2,"n":"Evento 2","titulo":"Taller de stencil","lugar":"La Paz","dia":"25","mes":"Nov","anio":2026,"hora":"2-3PM","fila":1,
+   "banner":"evento-banner.jpg","subtitulo":"Aprende a crear plantillas, experimentar con formas y dar vida a tus propias composiciones mediante el stencil.",
+   "heading":"Stencil para principiantes","descripcion":"Aprende a diseñar y crear tus propias plantillas mediante técnicas básicas de stencil.",
+   "fecha":"25 de noviembre de 2026","horario":"2:00 a 3:00 p. m.","nota":"No necesitas experiencia previa.",
+   "materiales":"Lápiz, borrador, cartulina o acetato, cúter, cinta adhesiva y pintura en aerosol.","foto":"evento-foto.jpg",
+   "talleristas":[{"nombre":"Valeria Méndez","rol":"Ilustradora independiente con experiencia en técnicas de esténcil","foto":"tallerista1.jpg"},{"nombre":"Lucas Fernández","rol":"Estudiante de Diseño Gráfico y artista urbano","foto":"tallerista2.jpg"}],
+   "ubicacion":{"titulo":"Parque de las Culturas y de la Madre Tierra","detalle":"Estación Central de Mi Teleférico (Línea Roja), en la zona del acceso del teleférico (antigua estación de trenes)","foto":"ubicacion.jpg"}},
+  {"id":3,"n":"Evento 3","titulo":"Charla sobre materiales","lugar":"Santa Cruz","dia":"30","mes":"Nov","anio":2026,"hora":"2-3PM","fila":1},
+  {"id":4,"n":"Evento 4","titulo":"Encuentro de artistas urbanos","lugar":"Cochabamba","dia":"02","mes":"Nov","anio":2026,"hora":"2-3PM","fila":2,"col":3},
+  {"id":5,"n":"Evento 5","titulo":"Concurso de formas","lugar":"La Paz","dia":"09","mes":"Nov","anio":2026,"hora":"2-3PM","fila":2},
+  {"id":6,"n":"Evento 6","titulo":"Crea tu primer stencil","lugar":"La Paz","dia":"15","mes":"Nov","anio":2026,"hora":"2-3PM","fila":3}
+ ]}
